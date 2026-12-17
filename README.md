@@ -1,10 +1,12 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="From pixels to processes — a stack map across interface, backend, delivery and systems, with Rust highlighted.">
+  <img src="assets/hero.svg" width="100%" alt="Full-stack. Down to Rust. — a tech stack profile covering interface, backend, delivery and systems.">
 </p>
 
-# Software, built end to end.
+# Hi, I'm xen.
 
-I build web products from the first pixel to the running process: reactive interfaces with **Vue.js, React and Next.js**, pragmatic server-side logic in **PHP**, containerised delivery with **Docker** — and **Rust** when performance, memory safety or low-level control is the deciding factor.
+I'm a full-stack developer. I build web apps with **Vue, React and Next.js** on the front end and **PHP** on the back end, then ship them with **Docker** and **GitHub Actions**.
+
+I also write **Rust** — for the parts where speed, memory safety or low-level control make the difference.
 
 ## Tech Stack
 
@@ -28,20 +30,8 @@ I build web products from the first pixel to the running process: reactive inter
 
 ![Rust](assets/badges/rust.svg)
 
-<sub>For the parts where it counts: speed, memory safety and control close to the metal.</sub>
+<sub>For performance-critical code, native tooling and low-level work.</sub>
 
-## How I Build
+## Get in touch
 
-- **Clarity over cleverness.** I favour explicit types, predictable interfaces and code that the next person can understand quickly.
-- **The right tool for the job.** Vue, React and Next.js for rich interfaces; PHP where it is pragmatic; Docker for repeatable environments; Rust when the problem demands more speed or control.
-- **Quality is part of the pipeline.** Automated browser tests, linting and formatting keep changes verifiable, so shipping does not rely on hope.
-
-## Let's Connect
-
-Have an interesting project or a problem worth solving? Explore my repositories here on GitHub — and feel free to get in touch.
-
----
-
-<p align="center">
-  <sub>Thanks for stopping by.</sub>
-</p>
+Got an interesting project, a question or just want to talk code? Feel free to reach out on GitHub.
