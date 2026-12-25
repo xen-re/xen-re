@@ -1,19 +1,28 @@
 <img src="assets/hero.png" alt="xen. — Fullstack Developer" width="100%">
 
-I’m xen. I build web apps from the interface down to the systems behind it. I reach for **Rust** when I need fine control over memory and performance.
+I’m xen, a full-stack developer and founder of [Ordframe](https://github.com/ordframe). I care as much about how an interface feels as I do about what happens under the hood.
 
-## Behind the blue mark
+I work mostly in **TypeScript** and **PHP** on the web. For systems programming, I use **Rust** to stay close to the hardware and control how memory is used.
 
-On my portfolio, the shape above is an interactive WebGL scene. It kept drawing new frames while I scrolled past it. So I made the idle animation step aside during scrolling, while keeping the model responsive to touch and keyboard input.
+## Languages
 
-In a two-second scroll test in Chrome, that took the scene from **242 instanced WebGL draw calls to 2** at the same measured frame rate.
+<p align="center">
+  <img src="assets/languages/rust.png" width="148" alt="Rust">
+  <img src="assets/languages/typescript.png" width="148" alt="TypeScript">
+  <img src="assets/languages/javascript.png" width="148" alt="JavaScript">
+  <img src="assets/languages/php.png" width="148" alt="PHP">
+</p>
 
-## My stack
+## Frameworks & tools
 
-| Area | Tools |
-| :--- | :--- |
-| Frontend | TypeScript, JavaScript, Vue, React, Next.js, Tailwind CSS |
-| Backend | PHP, Node.js, Bun |
-| Systems | Rust |
-| Testing & code quality | Playwright, ESLint, Prettier |
-| Development & CI | Git, Docker, GitHub Actions |
+**Interfaces**<br>
+![Vue.js](assets/badges/vue.svg) ![React](assets/badges/react.svg) ![Next.js](assets/badges/next.svg) ![Tailwind CSS](assets/badges/tailwind.svg)
+
+**Runtimes**<br>
+![Node.js](assets/badges/node.svg) ![Bun](assets/badges/bun.svg)
+
+**Testing & quality**<br>
+![Playwright](assets/badges/playwright.svg) ![ESLint](assets/badges/eslint.svg) ![Prettier](assets/badges/prettier.svg)
+
+**Delivery**<br>
+![Docker](assets/badges/docker.svg) ![GitHub Actions](assets/badges/actions.svg) ![Git](assets/badges/git.svg)
